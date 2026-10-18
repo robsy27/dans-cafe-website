@@ -41,7 +41,7 @@
        for up to a week after an update. index.html itself is not
        cached, so changing this number here invalidates them instantly.
        BUMP THE VERSION whenever styles.css or main.js changes. -->
-  <link rel="stylesheet" href="css/styles.css?v=20261017-1" />
+  <link rel="stylesheet" href="css/styles.css?v=20261018-1" />
 
   <!-- Enables the scroll-reveal animations only when JS is running, so the
        page still renders fully visible for screenshots, previews and crawlers. -->
@@ -135,13 +135,15 @@
     })();
   </script>
 
-  <!-- The inline SVG below is what the browser tab uses. It is a data URI,
-       which Google's favicon crawler cannot fetch, so the .ico and PNG
-       files are here for search results and phone home screens. -->
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
+  <!-- Icons. Every one of these is a real file: Google's favicon crawler
+       cannot fetch a data: URI, and it reads the LAST rel="icon" it finds,
+       so the inline SVG that used to sit at the end of this list was
+       actively preventing the logo appearing in search results.
+       favicon.ico carries a 48x48, which is the size Google asks for. -->
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237C8A73'/%3E%3Cellipse cx='32' cy='47' rx='15' ry='3' fill='%23F6F1E7'/%3E%3Cpath d='M17 22h28v11a14 14 0 0 1-14 14 14 14 0 0 1-14-14V22Z' fill='%23F6F1E7'/%3E%3Cpath d='M45 25h4a7 7 0 0 1 0 14h-4' fill='none' stroke='%23F6F1E7' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E" />
 
   <!-- Structured data: the cafe's details in the format search engines read.
        This is what lets Google show opening hours, phone and address
@@ -1133,6 +1135,6 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=20261017-1"></script>
+  <script src="js/main.js?v=20261018-1"></script>
 </body>
 </html>
