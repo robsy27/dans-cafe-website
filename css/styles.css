@@ -2508,6 +2508,19 @@ body.has-cookie-banner .mobile-order-bar {
    than navigating, styled to sit quietly with the copyright line. */
 .footer-legal { margin-left: auto; }
 
+/* Build credit. Same muted grey and underline as the legal links beside
+   it, so it reads as a signature rather than an advertisement. Left
+   followable on purpose: the point of it is that the link is a real
+   endorsement of the name from a real local site. */
+.footer-credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.footer-credit a:hover {
+  color: #fff;
+}
+
 .link-button {
   padding: 0;
   border: 0;
